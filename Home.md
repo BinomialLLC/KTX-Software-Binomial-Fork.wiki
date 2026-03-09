@@ -9,7 +9,7 @@ Also see the [Basis Universal Wiki](https://github.com/BinomialLLC/basis_univers
 The `btx` tool (and this repo) exists mainly for **validation, cross‑checking, interoperability testing, and standardization** of KTX2 files used with Basis Universal codecs.
 
 ```
-codec:
+codecs:
   XUASTC LDR, UASTC HDR 6x6i, etc.
 
 container:

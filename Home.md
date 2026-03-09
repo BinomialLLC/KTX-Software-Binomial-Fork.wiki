@@ -22,6 +22,6 @@ tooling:
 run‑time:
   transcoder (basisu_transcoder.cpp)
 
-two-way interoperability testing and validation :
+two-way interoperability testing and validation:
   btx CLI
 ```

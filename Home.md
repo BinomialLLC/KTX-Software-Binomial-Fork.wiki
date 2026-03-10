@@ -25,6 +25,6 @@ run‑time:
 two-way interoperability testing, basisu codec integration testing:
   btx CLI
 
-KTX2 specification validity testing:
+KTX2 specification validation testing:
   ktx CLI
 ```

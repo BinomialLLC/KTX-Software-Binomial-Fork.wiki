@@ -22,6 +22,9 @@ tooling:
 run‑time:
   transcoder (basisu_transcoder.cpp)
 
-two-way interoperability testing:
+two-way interoperability testing, basisu codec integration testing:
   btx CLI
+
+KTX2 specification validity testing:
+  ktx CLI
 ```

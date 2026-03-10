@@ -6,7 +6,7 @@ Also see the [Basis Universal Wiki](https://github.com/BinomialLLC/basis_univers
 
 ## Architecture Overview
 
-The `btx` tool (and this repo) exists mainly for **validation, cross‑checking, interoperability testing, and standardization** of KTX2 files used with Basis Universal codecs.
+The `btx` tool (and this repo) exists mainly for **cross‑checking and early interoperability testing** of KTX2 files used with Basis Universal related codecs. Specifically, `btx` can be used to test if KTX2 files emitted by `basisu` are readable, and vice versa. It should not be used for specification validation purposes - that's `ktx`'s job, which is upstream of this fork.
 
 ```
 codecs:
@@ -22,6 +22,6 @@ tooling:
 run‑time:
   transcoder (basisu_transcoder.cpp)
 
-two-way interoperability testing and validation:
+two-way interoperability testing:
   btx CLI
 ```
